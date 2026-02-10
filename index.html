@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mateus & Maria Clara</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+    <style>
+         
+         * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(to right, #f4f4ef, #e9efe6);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.left {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+}
+
+.left h2 {
+    font-size: 60px;
+    font-weight: 400;
+    color: #4a5a46;
+}
+
+.left span {
+    font-size: 18px;
+    letter-spacing: 4px;
+    color: #7d8a74;
+}
+
+.divider {
+    width: 2px;
+    height: 300px;
+    background-color: #4a5a46;
+}
+
+.right {
+    text-align: center;
+}
+
+.subtitle {
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 20px;
+    color: #6b7766;
+}
+
+.right h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: #4a5a46;
+}
+
+.and {
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+.date-box {
+    margin: 25px auto;
+    padding: 10px 30px;
+    border: 2px solid #4a5a46;
+    border-radius: 30px;
+    font-weight: bold;
+    width: fit-content;
+    color: #4a5a46;
+}
+
+.location {
+    margin-top: 10px;
+    letter-spacing: 2px;
+    color: #6b7766;
+}
+
+button {
+    margin-top: 30px;
+    padding: 12px 25px;
+    border: none;
+    background-color: #4a5a46;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #6b7766;
+}
+
+
+
+    </style>
+
+
+</head>
+<body>
+
+
+    <section class="container">
+
+        <div class="left">
+            <h2>SAVE</h2>
+            <span>THE</span>
+            <h2>DATE</h2>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="right">
+            <p class="subtitle">CELEBRAREMOS JUNTOS A NOSSA UNIÃO</p>
+
+            <h1>MATEUS</h1>
+            <h1 class="and">&</h1>
+            <h1>MARIA CLARA</h1>
+
+            <div class="date-box">
+                25 SETEMBRO, 2026
+            </div>
+
+            <p class="location">NITERÓI - 19H</p>
+
+            <button onclick="mostrarMensagem()">Confirmar Presença</button>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
